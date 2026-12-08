@@ -1,0 +1,12 @@
+Updated portfolio content based on the supplied CV.
+
+1. Replace your existing src/App.tsx with this version (already updated in this folder).
+2. Keep public/images/profile.webp and the other project files unchanged.
+3. Start the project with: npm run dev
+
+Contact:
+- Email: fatimazahraaitaziz@gmail.com (opens Gmail compose)
+- LinkedIn: https://www.linkedin.com/in/fatima-zahra-ait-aziz-72652424b/
+- GitHub: https://github.com/fatimazahra1l
+
+The phone number is intentionally not included.
